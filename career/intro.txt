@@ -1,0 +1,8 @@
+intro
+history
+hello world
+variables
+indentation
+data types
+string and string methods
+operators(arithmetic)
